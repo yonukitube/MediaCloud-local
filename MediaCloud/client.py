@@ -313,11 +313,10 @@ class ClientApp:
                 # UPLOAD NEW FILE
                 with open(path, "rb") as f:
                     response = requests.post(
-                        self.ip.get() + "/upload",
-                        files={"file": f},
-                        data={"owner_id": self.device_id},
-                        timeout=60
-                    )
+    self.ip.get() + "/upload",
+    files={"file": f},
+    data={"owner_id": self.device_id}
+)
 
                 response.raise_for_status()
 
